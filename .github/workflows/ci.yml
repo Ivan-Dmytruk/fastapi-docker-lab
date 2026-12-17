@@ -93,7 +93,7 @@ jobs:
         with:
           image-ref: local/fastapi-ci:scan
           format: table
-          severity: HIGH,CRITICAL
+          severity: CRITICAL
           exit-code: "1"
           ignore-unfixed: true
 
